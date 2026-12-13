@@ -17,13 +17,13 @@
 
   <!-- Main Heading with Waving Hand GIF -->
   <h1>
-    Hi there, I'm <span style="color:#00F5D4;">Usama Abdullah</span> 
-      </h1>
+  Hi there, I'm <span style="color:#00F5D4;">Usama Abdullah</span> 
+  </h1>
 
   <!-- Dynamic Typing SVG Animation -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=75&lines=🩺+AI+Engineer+%26+Healthcare+Solutions+Architect+🤖;🌉+The+Bridge+Between+Medical+Logic+and+Agentic+AI" alt="Typing SVG" />
-  </a>
+  <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h1>
+
+<h3>AI Engineer & Healthcare Solutions Architect | The Bridge Between Medical Logic and Agentic AI</h3>
 
   <br/>
 
