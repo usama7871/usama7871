@@ -18,8 +18,7 @@
   <!-- Main Heading with Waving Hand GIF -->
   <h1>
     Hi there, I'm <span style="color:#00F5D4;">Usama Abdullah</span> 
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px" />
-  </h1>
+      </h1>
 
   <!-- Dynamic Typing SVG Animation -->
   <a href="https://git.io/typing-svg">
