@@ -10,11 +10,32 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<div align='center'>
-  <h2><b>السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ...✨</b></h2>
-  <h1>Hi there, I'm Usama Abdullah 👋 🩺 🤖 <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h1>
-  <h3>AI Engineer & Healthcare Solutions Architect | The Bridge Between Medical Logic and Agentic AI</h3>
-  <p><i>"Medicine saves lives. AI makes it faster."</i></p>
+<div align="center">
+
+  <!-- Animated Gradient Wave Banner (Capsule Render) -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=السَّلاَمُ%20عَلَيْكُمْ%20وَرَحْمَةُ%20اللهِ%20وَبَرَكَاتُهُ&fontSize=30&fontColor=00F5D4&animation=fadeIn&fontAlignY=38&desc=✨%20Welcome%20to%20my%20Digital%20Lab%20✨&descAlignY=62&descSize=16&descColor=A8DADC" width="100%" />
+
+  <!-- Main Heading with Waving Hand GIF -->
+  <h1>
+    Hi there, I'm <span style="color:#00F5D4;">Usama Abdullah</span> 
+    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px" />
+  </h1>
+
+  <!-- Dynamic Typing SVG Animation -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=75&lines=🩺+AI+Engineer+%26+Healthcare+Solutions+Architect+🤖;🌉+The+Bridge+Between+Medical+Logic+and+Agentic+AI" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- Glowing Animated Quote Card -->
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=4000&pause=2000&color=FFD166&center=true&vCenter=true&width=600&height=40&lines=%22Medicine+saves+lives.+AI+makes+it+faster.%22+%E2%9A%A1" alt="Quote SVG" />
+  </p>
+
+  <!-- Animated ECG / Pulse Divider -->
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
